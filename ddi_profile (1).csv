@@ -1,0 +1,101 @@
+side_effect_id,side_effect_name,score
+C0221247,avascular necrosis,0.503827
+C0028077,night blindness,0.488800
+C0025160,megacolon,0.483921
+C0008049,chicken pox,0.482239
+C0152169,renal colic,0.481799
+C1527407,eosinophilic pneumonia,0.481283
+C0035220,neonatal respiratory distress syndrome,0.480350
+C0020258,normal pressure hydrocephalus,0.480296
+C0038833,superior vena cava syndrome,0.480042
+C0031538,phimosis,0.479732
+C0085166,bacterial vaginitis,0.477253
+C0032633,dyshidrosis,0.477228
+C0302592,carcinoma of the cervix,0.476990
+C0007868,cervical dysplasia,0.476819
+C0002884,anaemia hypochromic,0.476473
+C0149741,breast discharge,0.476104
+C1261473,sarcoma,0.475833
+C0021099,impetigo,0.475744
+C0026919,atypical mycobacterial infection,0.475681
+C0032273,pneumoconiosis,0.475551
+C0332687,Burns Second Degree,0.475266
+C0019693,HIV disease,0.474096
+C0006152,Breast swelling,0.473935
+C0262414,cervical vertebral fracture,0.473725
+C0008312,primary biliary cirrhosis,0.473639
+C0238154,epidural hematoma,0.473593
+C0006105,brain abscess,0.473350
+C0276143,Viral Pharyngitis,0.473228
+C0015645,fasciitis,0.472899
+C0009193,coccydynia,0.472787
+C0014175,endometriosis,0.472199
+C0426636,defaecation urgency,0.472000
+C0013274,patent ductus arteriosis,0.471981
+C0027092,myopia,0.471937
+C0024282,lymphocytosis,0.471440
+C0040456,Tooth Impacted,0.471402
+C0015300,exophthalmos,0.471345
+C0006012,borderline personality disorder,0.471168
+C0027022,MPD,0.471167
+C0027822,neurodermatitis,0.470963
+C0243010,encephalitis viral,0.470739
+C0262365,abnormal mammogram,0.470427
+C0010034,corneal disorder,0.470284
+C0178428,sinus arrest,0.470162
+C0004690,balanitis,0.470021
+C0032305,Pneumocystis carinii pneumonia,0.469556
+C0005687,distended bladder,0.469489
+C0152013,lung adenocarcinoma,0.469389
+C0013390,dysmenorrhea,0.469247
+C0026780,Mumps,0.469023
+C0009326,Collagen disease,0.469018
+C0020514,Hyperprolactinaemia,0.468973
+C0086438,hypogammaglobulinaemia,0.468496
+C0029124,optic atrophy,0.468282
+C0019572,hirsuitism,0.468230
+C0600327,toxic shock,0.468227
+C0521620,hydroureter,0.468202
+C0042164,intraocular inflammation,0.468062
+C0155773,portal vein thrombosis,0.468041
+C0009375,colon neoplasm,0.468033
+C0021345,infectious mononucleosis,0.467463
+C0149925,SCLC,0.467241
+C0740858,substance abuse,0.467118
+C0241353,testicular swelling,0.467095
+C1621958,glioblastoma multiforme,0.467012
+C0016479,food poisoning,0.466846
+C0042961,volvulus,0.466817
+C0190211,coronary angioplasty,0.466694
+C0151971,intestinal ulcer,0.466406
+C0037578,soft tissue injuries,0.466342
+C0009088,cluster headache,0.466322
+C0030326,panniculitis,0.466228
+C0282005,swollen scrotum,0.466051
+C0006846,cutaneous candidiasis,0.465993
+C0037995,splenectomy,0.465985
+C0149678,EBV infection,0.465836
+C0033845,benign intracranial hypertension,0.465735
+C0574960,sacroiliitis,0.465403
+C0009410,colostomy,0.465198
+C0025637,methaemoglobinaemia,0.465020
+C0011633,dermatomyositis,0.465007
+C0002726,amyloidosis,0.464993
+C0015423,eyelid diseases,0.464721
+C0007860,cervicitis,0.464703
+C0026948,mycosis fungoides,0.464594
+C0019917,hordeolum,0.464547
+C0156404,irregular menstrual cycle,0.464443
+C1258666,ganglion,0.464309
+C0029936,oophorectomy,0.464242
+C0018818,ventricular septal defect,0.464077
+C0040485,retrocollis,0.463980
+C1384606,dyspareunia,0.463856
+C0042907,vitreous detachment,0.463718
+C0085786,fibrosing alveolitis,0.463334
+C0155540,ear discharge,0.463071
+C0235660,galactorrhea,0.462705
+C1510471,hypovitaminosis,0.462563
+C0039446,telangiectases,0.462458
+C0259749,autonomic neuropathy,0.462353
+C0010043,corneal ulcer,0.462318
