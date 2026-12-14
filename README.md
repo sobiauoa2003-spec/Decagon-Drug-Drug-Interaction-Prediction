@@ -20,17 +20,7 @@ By learning relationships within this network, the model estimates possible side
 Drug 1: (+-)-Adrenaline  
 Drug 2: (+-)-Darifenacin
 
-The model generates a predicted side-effect profile for this drug combination.
-
- Repository Structure
-
-```text
-Drug-Combination-Analysis-Using-Decagon/
-│
-├── ddi_profile 1.csv
-│
-└── README.md
-```
+The model generates a predicted side-effect profile for this drug combination
 
  Output File
 
